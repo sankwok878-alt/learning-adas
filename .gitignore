@@ -5,3 +5,38 @@ __pycache__/
 # Virtual environments
 .venv/
 venv/
+
+# C++ / CMake build outputs
+build/
+install/
+log/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+CTestTestfile.cmake
+Testing/
+*.o
+*.a
+*.so
+*.out
+*.exe
+
+# Week 07 local compiled binaries & permission demo file
+week07/arithmetic
+week07/hello
+week07/input_number
+week07/variables
+week07/perm_demo.txt
+
+# ROS / simulation temporary artifacts
+*.bag
+*.db3
+*.mcap
+tmp/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
